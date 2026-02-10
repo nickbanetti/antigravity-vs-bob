@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity vs. IBM Bob</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=Inter:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+
+<body>
+  <div id="app">
+    <!-- Section 1: Bob (The Past) -->
+    <section id="section-bob" class="full-screen theme-bob">
+      <div class="bob-container">
+        <div class="bob-window">
+          <div class="window-header">
+            <span>IBM_BOB.EXE</span>
+            <span>X</span>
+          </div>
+          <div class="window-content">
+            <div class="bob-dialog">
+              <p id="bob-message">It looks like you're trying to view this website.</p>
+              <p>Would you like me to slow that down for you?</p>
+            </div>
+
+            <div class="bob-avatar">
+              <div class="bob-eye left">
+                <div class="bob-pupil"></div>
+              </div>
+              <div class="bob-eye right">
+                <div class="bob-pupil"></div>
+              </div>
+              <div class="bob-mouth"></div>
+              <div class="bob-tie"></div>
+            </div>
+
+            <div style="margin-top: 20px; text-align: left; width: 100%;">
+              <p>Loading Context...</p>
+              <div style="background: #fff; border: 1px solid #888; height: 20px; width: 100%; position: relative;">
+                <div id="loading-bar" style="background: #000080; height: 100%; width: 5%;"></div>
+              </div>
+            </div>
+
+            <div style="margin-top: 20px; display: flex; gap: 10px;">
+              <button class="bob-btn" id="submit-btn" style="z-index: 5;">I Agree</button>
+              <button class="bob-btn" id="cancel-btn">Cancel</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Antigravity (The Future) -->
+    <section id="section-antigravity" class="full-screen theme-antigravity hidden">
+      <div class="ag-container">
+        <!-- WebGL Core -->
+        <div id="webgl-container" style="position: absolute; top:0; left:0; width:100%; height:100%; z-index:0;"></div>
+
+        <!-- Background FX (Grid remains as floor) -->
+        <div class="ag-grid-floor"></div>
+
+        <!-- Hero Section -->
+        <div class="flex-center full-screen" style="flex-direction: column;">
+          <div class="glass-panel active">
+            <h1 class="ag-title">ANTIGRAVITY</h1>
+            <p class="ag-subtitle">Limitless Context. Agentic Execution. Infinite Possibility.</p>
+            <div class="scroll-prompt">
+              <p>Scroll to Explore</p>
+              <div style="font-size: 20px;">↓</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature: Limitless Context -->
+        <div class="glass-panel" style="margin-top: 20vh;">
+          <h2 class="ag-title" style="font-size: 3rem;">10,000,000 Tokens</h2>
+          <p class="ag-subtitle">While Bob buffers, Antigravity remembers everything.</p>
+          <div class="ag-features">
+            <div class="ag-feature-card">
+              <span class="feature-icon">🧠</span>
+              <div class="feature-title">Total Recall</div>
+              <div class="feature-desc">Instant access to your entire codebase, docs, and history.</div>
+            </div>
+            <div class="ag-feature-card">
+              <span class="feature-icon">⚡</span>
+              <div class="feature-title">Instant Logic</div>
+              <div class="feature-desc">Complex reasoning happens in milliseconds, not minutes.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature: Agentic Power -->
+        <div class="glass-panel" style="margin-top: 20vh;">
+          <h2 class="ag-title" style="font-size: 3rem;">True Agency</h2>
+          <p class="ag-subtitle">Bob waits for permission. Antigravity takes the initiative.</p>
+          <div class="ag-features">
+            <div class="ag-feature-card">
+              <span class="feature-icon">🛠️</span>
+              <div class="feature-title">Self-Correcting</div>
+              <div class="feature-desc">Errors are detected and fixed before you even see them.</div>
+            </div>
+            <div class="ag-feature-card">
+              <span class="feature-icon">🎨</span>
+              <div class="feature-title">Creative Partner</div>
+              <div class="feature-desc">From code to design, Antigravity collaborates with you.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Final Call to Action -->
+        <div class="glass-panel" style="margin-top: 20vh; margin-bottom: 20vh;">
+          <h2 class="ag-title" style="font-size: 4rem;">Upgrade Reality</h2>
+          <p class="ag-subtitle">Leave the floppy disks behind.</p>
+          <button class="bob-btn"
+            style="background: #fff; color: #000; border: none; border-radius: 30px; padding: 15px 40px; font-family: var(--font-body); font-weight: bold; cursor: pointer; transform: scale(1.2);">Initialize
+            Antigravity</button>
+        </div>
+
+      </div>
+    </section>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

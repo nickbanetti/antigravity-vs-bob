@@ -1,0 +1,24 @@
+@import './bob.css';
+@import './antigravity.css';
+
+:root {
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  background-color: #000; /* Fallback */
+}
+
+/* Utilities */
+.hidden { display: none; }
+.flex-center { display: flex; justify-content: center; align-items: center; }
+.full-screen { width: 100vw; height: 100vh; position: relative; }
